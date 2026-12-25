@@ -16,8 +16,7 @@ Built on the [pcrecomp](https://github.com/sp00nznet/pcrecomp) toolchain
 ## Getting Started
 
 You need **your own copy of Periodic Table 2002 1.2.1**: `Periodic Table
-2002.msi` (on the Internet Archive in the Tucows collection, item
-`tucows_363354_Periodic_Table_2002`), or the folder it installed to. Nothing
+2002.msi`, or the folder it installed to. Nothing
 from the program is in this repository or downloaded for you. You don't have
 to install it: Setup unpacks the .msi with `msiexec /a`, which installs
 nothing, and takes the program and its four OCX controls from it.

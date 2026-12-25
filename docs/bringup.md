@@ -4,10 +4,9 @@ How a native-code VB6 exe came up on `native32`, in the order things broke.
 The toolkit half is in pcrecomp `main`
 (`tools/pe/vb6.py`, `runtime/native32/vb6rt.c`).
 
-## The download
+## The installer
 
-`tucows_363354_Periodic_Table_2002.zip` holds `Periodic_Table_2002.zip`, which
-holds `Periodic Table 2002.msi`: a Windows Installer package made with Wise
+The program comes as `Periodic Table 2002.msi`: a Windows Installer package made with Wise
 for Windows Installer, not a Wise script installer (so pcrecomp's
 `extract_wise.py` is not the tool here). `msiexec /a` unpacks it without
 installing anything, and gives the full tree: the exe, `PowerButton.ocx`,
